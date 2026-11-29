@@ -1,0 +1,9 @@
+00:19:09.924 [main] servicio del club arrancado
+00:19:09.924 [limpiador] vuelta de limpieza: empiezo
+00:19:10.206 [limpiador] franja 2 liberada (era de ana)
+00:19:10.828 [limpiador] franja 5 liberada (era de bruno)
+00:19:11.257 [limpiador] vuelta de limpieza: termino sin dejar nada a medias
+00:19:12.270 [limpiador] vuelta de limpieza: empiezo
+00:19:12.994 [limpiador] vuelta de limpieza: termino sin dejar nada a medias
+00:19:12.994 [limpiador] limpiador detenido. Interrumpido=true
+00:19:12.994 [main] main: limpiador unido

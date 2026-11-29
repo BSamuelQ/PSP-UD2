@@ -1,0 +1,81 @@
+Ejecución 1
+hilo-bruno toma Franja#2
+hilo-ana toma Franja#1
+INTERBLOQUEO detectado entre 2 hilos:
+hilo-ana espera java.lang.Object@5af3afd9 que tiene hilo-bruno
+se quedó en GestorReservas.intercambiar(GestorReservas.java:35)
+hilo-bruno espera java.lang.Object@4466af20 que tiene hilo-ana
+se quedó en GestorReservas.intercambiar(GestorReservas.java:35)
+Ejecución 2
+hilo-ana toma Franja#1
+hilo-bruno toma Franja#2
+INTERBLOQUEO detectado entre 2 hilos:
+hilo-ana espera java.lang.Object@5af3afd9 que tiene hilo-bruno
+se quedó en GestorReservas.intercambiar(GestorReservas.java:35)
+hilo-bruno espera java.lang.Object@4466af20 que tiene hilo-ana
+se quedó en GestorReservas.intercambiar(GestorReservas.java:35)
+Ejecución 3
+hilo-ana toma Franja#1
+hilo-bruno toma Franja#2
+INTERBLOQUEO detectado entre 2 hilos:
+hilo-ana espera java.lang.Object@5af3afd9 que tiene hilo-bruno
+se quedó en GestorReservas.intercambiar(GestorReservas.java:35)
+hilo-bruno espera java.lang.Object@4466af20 que tiene hilo-ana
+se quedó en GestorReservas.intercambiar(GestorReservas.java:35)
+Ejecución 4
+hilo-ana toma Franja#1
+hilo-bruno toma Franja#2
+INTERBLOQUEO detectado entre 2 hilos:
+hilo-ana espera java.lang.Object@5af3afd9 que tiene hilo-bruno
+se quedó en GestorReservas.intercambiar(GestorReservas.java:35)
+hilo-bruno espera java.lang.Object@4466af20 que tiene hilo-ana
+se quedó en GestorReservas.intercambiar(GestorReservas.java:35)
+Ejecución 5
+hilo-ana toma Franja#1
+hilo-bruno toma Franja#2
+INTERBLOQUEO detectado entre 2 hilos:
+hilo-ana espera java.lang.Object@5af3afd9 que tiene hilo-bruno
+se quedó en GestorReservas.intercambiar(GestorReservas.java:35)
+hilo-bruno espera java.lang.Object@4466af20 que tiene hilo-ana
+se quedó en GestorReservas.intercambiar(GestorReservas.java:35)
+Ejecución 6
+hilo-ana toma Franja#1
+hilo-bruno toma Franja#2
+INTERBLOQUEO detectado entre 2 hilos:
+hilo-ana espera java.lang.Object@5af3afd9 que tiene hilo-bruno
+se quedó en GestorReservas.intercambiar(GestorReservas.java:35)
+hilo-bruno espera java.lang.Object@4466af20 que tiene hilo-ana
+se quedó en GestorReservas.intercambiar(GestorReservas.java:35)
+Ejecución 7
+hilo-bruno toma Franja#2
+hilo-ana toma Franja#1
+INTERBLOQUEO detectado entre 2 hilos:
+hilo-ana espera java.lang.Object@5af3afd9 que tiene hilo-bruno
+se quedó en GestorReservas.intercambiar(GestorReservas.java:35)
+hilo-bruno espera java.lang.Object@4466af20 que tiene hilo-ana
+se quedó en GestorReservas.intercambiar(GestorReservas.java:35)
+Ejecución 8
+hilo-bruno toma Franja#2
+hilo-ana toma Franja#1
+INTERBLOQUEO detectado entre 2 hilos:
+hilo-ana espera java.lang.Object@5af3afd9 que tiene hilo-bruno
+se quedó en GestorReservas.intercambiar(GestorReservas.java:35)
+hilo-bruno espera java.lang.Object@4466af20 que tiene hilo-ana
+se quedó en GestorReservas.intercambiar(GestorReservas.java:35)
+Ejecución 9
+hilo-ana toma Franja#1
+hilo-bruno toma Franja#2
+INTERBLOQUEO detectado entre 2 hilos:
+hilo-ana espera java.lang.Object@5af3afd9 que tiene hilo-bruno
+se quedó en GestorReservas.intercambiar(GestorReservas.java:35)
+hilo-bruno espera java.lang.Object@4466af20 que tiene hilo-ana
+se quedó en GestorReservas.intercambiar(GestorReservas.java:35)
+Ejecución 10
+hilo-ana toma Franja#1
+hilo-bruno toma Franja#2
+INTERBLOQUEO detectado entre 2 hilos:
+hilo-ana espera java.lang.Object@5af3afd9 que tiene hilo-bruno
+se quedó en GestorReservas.intercambiar(GestorReservas.java:35)
+hilo-bruno espera java.lang.Object@4466af20 que tiene hilo-ana
+se quedó en GestorReservas.intercambiar(GestorReservas.java:35)
+Cuelgues en 10 ejecuciones: 10

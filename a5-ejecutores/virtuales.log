@@ -1,0 +1,8 @@
+espera plataforma 0 5401 ms total=10000
+espera plataforma 1 5407 ms total=10000
+cpu plataforma 0 130 ms total=2630000
+cpu plataforma 1 116 ms total=2630000
+espera virtual 0 239 ms total=10000
+espera virtual 1 136 ms total=10000
+cpu virtual 0 116 ms total=2630000
+cpu virtual 1 117 ms total=2630000

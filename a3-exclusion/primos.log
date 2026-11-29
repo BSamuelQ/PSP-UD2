@@ -1,0 +1,12 @@
+atomic 0 TOTAL 8 hilos: 1996 ms total=1270607
+atomic 1 TOTAL 8 hilos: 2001 ms total=1270607
+atomic 2 TOTAL 8 hilos: 2024 ms total=1270607
+atomic 3 TOTAL 8 hilos: 2246 ms total=1270607
+atomic 4 TOTAL 8 hilos: 2073 ms total=1270607
+atomic 5 TOTAL 8 hilos: 1948 ms total=1270607
+local 0 TOTAL 8 hilos: 1980 ms total=1270607
+local 1 TOTAL 8 hilos: 1948 ms total=1270607
+local 2 TOTAL 8 hilos: 2107 ms total=1270607
+local 3 TOTAL 8 hilos: 2080 ms total=1270607
+local 4 TOTAL 8 hilos: 1962 ms total=1270607
+local 5 TOTAL 8 hilos: 2039 ms total=1270607

@@ -1,0 +1,10 @@
+00:19:48.440 [main] servicio del club arrancado
+00:19:48.440 [limpiador] vuelta de limpieza: empiezo
+00:19:48.681 [limpiador] franja 2 liberada (era de ana)
+00:19:48.895 [main] main termina: se dispara el gancho de cierre
+00:19:48.896 [gancho-cierre] apagando: interrumpo el limpiador
+00:19:48.896 [limpiador] franja 5 liberada (era de bruno)
+00:19:48.896 [limpiador] vuelta de limpieza: termino sin dejar nada a medias
+00:19:48.896 [limpiador] limpiador detenido. Interrumpido=true
+00:19:48.896 [gancho-cierre] limpiador detenido y unido
+00:19:48.896 [gancho-cierre] servicio apagado
